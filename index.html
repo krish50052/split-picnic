@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Split Picnic | Krrish Choure</title>
+<meta name="description" content="Split a group bill with a tip and see exactly who covers the last few paise.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script></head>
+<body><header><b><i aria-hidden="true"></i>Split Picnic</b><a href="https://github.com/krish50052/split-picnic">View source ↗</a></header>
+<main><section><div><div class="micro">The group bill calculator</div><h1>Split the bill.</h1><p>Share the cost down to the last paise.</p>
+<form><label>Bill amount (₹)<input id="bill" type="number" min=".01" max="100000000" step=".01" value="1250" required></label>
+<label>Tip (%)<input id="tip" type="number" min="0" max="100" step=".01" value="10" required></label>
+<div class="row" id="tips"><button type="button">0%</button><button type="button">5%</button><button type="button">10%</button><button type="button">15%</button></div>
+<label for="people">People</label><div class="row count"><button type="button" id="minus" aria-label="Remove person">−</button><input id="people" value="4" type="number" min="1" max="200" required><button type="button" id="plus" aria-label="Add person">+</button></div></form></div>
+<article aria-live="polite"><div class="micro">✳ &nbsp; Picnic receipt</div><hr><div class="row">Bill <b id="base"></b></div><div class="row">Tip <b id="extra"></b></div><div class="row">Total <b id="total"></b></div><hr><p id="who"></p><h2 id="each"></h2><p id="others"></p><button id="copy" class="primary">Copy split</button></article></section></main>
+<footer><a href="https://krrish-choure.vercel.app/">Krrish Choure ↗</a><span>Made for the web</span></footer></body></html>
